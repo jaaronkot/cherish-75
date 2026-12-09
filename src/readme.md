@@ -2,9 +2,9 @@
 
 A customizable 75%  keyboard, support both HOTSWAP and SOLDER.
 
-* Keyboard Maintainer: [gezhaoyou](https://github.com/gezhaoyou)
-* Hardware Supported: [gezhaoyou](https://github.com/gezhaoyou)
-* Hardware Availability: [Cherish-75](https://github.com/gezhaoyou/Cherish-75)
+* Keyboard Maintainer: [Jaaron kot](https://github.com/jaaronkot)
+* Hardware Supported: [Jaaron kot](https://github.com/jaaronkot)
+* Hardware Availability: [Cherish-75](https://github.com/jaaronkot/Cherish-75)
 
 Make example for this keyboard (after setting up your build environment):
 
