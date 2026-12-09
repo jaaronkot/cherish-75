@@ -49,71 +49,58 @@ Cherish-75，Gasket结构客制化机械键盘，PCB已打样验证，配备有�
 
 ## 电路板
 ### 黑色
-![top](./imgs/top.png)
+![top](./imgs/top.jpg)
 
-![bottom](./imgs/bottom.png)
+![bottom](./imgs/bottom.jpg)
 
 ### 白色:
-![top](./imgs/white-top.png)
+![top](./imgs/white-top.jpg)
 
-![bottom](./imgs/white-bottom.png)
+![bottom](./imgs/white-bottom.jpg)
 
 ### 子板
 
-![daughterboard](./imgs/daughterboard-1.png)
+![daughterboard](./imgs/daughterboard-1.jpg)
 
-![daughterboard](./imgs/daughterboard-2.png)
+![daughterboard](./imgs/daughterboard-2.jpg)
 
 ## 配列
 
-![layout](./imgs/layout.png)
+![layout](./imgs/layout.jpg)
 
 **Via**
-![layout](./imgs/cherish-75-via.png)
+![layout](./imgs/cherish-75-via.jpg)
 
 ## 外壳
 ### 上壳 样式1
 
-![top-case](./imgs/top-case.png)
+![top-case](./imgs/top-case.jpg)
 
 ### 上壳 样式2
 
 右下角去除一个按键，增加 `X` 装饰，无限可能
 
-![top-case-x](./imgs/top-case-x.png)
+![top-case-x](./imgs/top-case-x.jpg)
 
-![top-case-x](./imgs/top-case-x-2.png)
+![top-case-x](./imgs/top-case-x-2.jpg)
 
 
 ### 整体效果
-![top-case](./imgs/3d-1.png)
+![top-case](./imgs/3d-1.jpg)
 
-![top-case](./imgs/3d-2.png)
+![top-case](./imgs/3d-2.jpg)
 
- 
+
 ## 实体
 
 ### PCB打样
 
 ![pic-3](./imgs/pcb-3.jpg)
 
-![pic-4](./imgs/pcb-4.jpg)
+
 
 **焊接：**
 ![pic](./imgs/pcb-1.jpg)
 
 
-### 定位板
 
-[plate-1.jpg](imgs/plate-1.jpg)
-
-### 组装实体
-![pic](./imgs/bd-1.jpg)
-
-### 视频
-**BiliBili**
-
-[![bilibili](https://res.cloudinary.com/marcomontalbano/image/upload/v1717640150/video_to_markdown/images/youtube--ES9FB7N3KS8-c05b58ac6eb4c4700831b2b3070cd403.jpg)](https://www.bilibili.com/video/BV1CS4y1W7Da/)
- 
-**Youtube**
-[![Cherish-75](https://res.cloudinary.com/marcomontalbano/image/upload/v1717640150/video_to_markdown/images/youtube--ES9FB7N3KS8-c05b58ac6eb4c4700831b2b3070cd403.jpg)](https://www.youtube.com/watch?v=ES9FB7N3KS8&t=7s "Cherish-75")
